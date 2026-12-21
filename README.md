@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Data.gov Inventory is a federal government open-data portal for United States running CKAN. It exposes the CKAN catalog API, a standardized machine-readable interface over approximately an open datasets, supporting programmatic dataset search, metadata retrieval, and resource access. Because it runs CKAN, it shares a consistent API surface with every other CKAN portal, making it uniformly harvestable and integrable.
+Data.gov Inventory is the official open data catalog for the United States federal government, powered by the CKAN platform. It provides a public, programmatic interface to discover, search, and retrieve metadata about thousands of datasets across multiple agencies. The API follows the standard CKAN Action API, offering endpoints such as package_search, package_show, and resource_search, enabling developers to integrate open data into applications, research, and analysis workflows. The service is freely accessible without authentication, supporting open data initiatives and transparency across the government.
 
 **Areas:** Open Data · CKAN · Data Catalog · DCAT · Government Data · Federal Government · United States
 
@@ -72,37 +72,65 @@ Data.gov Inventory is a federal government open-data portal for United States ru
 
 Everything profiled for Data.gov Inventory is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/inventory-data-gov/](https://apis.io/providers/inventory-data-gov/)** — or go straight to one of the APIs or properties below.
 
-### APIs (1)
+### APIs (11)
 
 - [Data.gov Inventory CKAN Action API](https://apis.io/apis/inventory-data-gov/catalog/) — CKAN Action API for Data.gov Inventory, a consistent JSON-over-HTTP interface over a catalog of an open datasets. Standard actions include package_search,…
+- [Data.gov Inventory Dataset API](https://apis.io/apis/inventory-data-gov/inventory-data-gov-dataset-api/) — The Dataset API from Data.gov Inventory, for dataset.
+- [Data.gov Inventory Harvest Record API](https://apis.io/apis/inventory-data-gov/inventory-data-gov-harvest-record-api/) — The Harvest Record API from Data.gov Inventory, for harvest record.
+- [Data.gov Inventory Keywords API](https://apis.io/apis/inventory-data-gov/inventory-data-gov-keywords-api/) — The Keywords API from Data.gov Inventory, for keywords.
+- [Data.gov Inventory Location API](https://apis.io/apis/inventory-data-gov/inventory-data-gov-location-api/) — The Location API from Data.gov Inventory, for location.
+- [Data.gov Inventory Locations API](https://apis.io/apis/inventory-data-gov/inventory-data-gov-locations-api/) — The Locations API from Data.gov Inventory, for locations.
+- [Data.gov Inventory Organizations API](https://apis.io/apis/inventory-data-gov/inventory-data-gov-organizations-api/) — The Organizations API from Data.gov Inventory, for organizations.
+- [Data.gov Inventory Publishers API](https://apis.io/apis/inventory-data-gov/inventory-data-gov-publishers-api/) — The Publishers API from Data.gov Inventory, for publishers.
+- [Data.gov Inventory Search API](https://apis.io/apis/inventory-data-gov/inventory-data-gov-search-api/) — The Search API from Data.gov Inventory, for search.
+- [Data.gov Inventory Stats API](https://apis.io/apis/inventory-data-gov/inventory-data-gov-stats-api/) — The Stats API from Data.gov Inventory, for stats.
+- [Data.gov Inventory Open Search API](https://apis.io/apis/inventory-data-gov/inventory-data-gov-open-search-api/) — The Open Search API from Data.gov Inventory, for open search.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Data.gov Inventory Agentic Access](https://apis.io/agentic-access/inventory-data-gov/inventory-data-gov-agentic-access/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Inventory Data Gov Context](https://apis.io/jsonld/inventory-data-gov/inventory-data-gov-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Data.gov Inventory API Rules](https://apis.io/rules/inventory-data-gov/inventory-data-gov-rules/)
+
 #### Security (1)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Inventory Data Gov Domain Security](https://apis.io/security/inventory-data-gov/inventory-data-gov-domain-security/)
+- [Data.gov Inventory Domain Security](https://apis.io/security/inventory-data-gov/inventory-data-gov-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Inventory Data Gov Plans Pricing](https://apis.io/plans/inventory-data-gov/inventory-data-gov-plans-pricing/)
+- [Data.gov Inventory Plans Pricing](https://apis.io/plans/inventory-data-gov/inventory-data-gov-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Inventory Data Gov Rate Limits](https://apis.io/rate-limits/inventory-data-gov/inventory-data-gov-rate-limits/)
+- [Data.gov Inventory Rate Limits](https://apis.io/rate-limits/inventory-data-gov/inventory-data-gov-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Inventory Data Gov Finops](https://apis.io/finops/inventory-data-gov/inventory-data-gov-finops/)
+- [Data.gov Inventory Finops](https://apis.io/finops/inventory-data-gov/inventory-data-gov-finops/)
 
 ## Where to find this API
 
@@ -110,21 +138,22 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://inventory.data.gov)
 - [Documentation](https://docs.ckan.org/en/latest/api/)
+- [Getting started](https://docs.ckan.org/en/latest/maintaining/getting-started.html)
 
 ## API Evangelist rating
 
-**Kin Score 9.1** — minimal · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 8.0** — minimal · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 66.1 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
-| Operational transparency | 5.3 |
+| Operational transparency | 4.8 |
 | Developer ergonomics | 9.5 |
-| Access clarity | 5.3 |
+| Access clarity | 4.3 |
 
-**Agent readiness 0.6** — human-only
+**Agent readiness 1.3** — human-only
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -147,8 +176,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 5.9** — Government & Public Sector
+**Regulatory alignment 0.0** — Government & Public Sector
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/inventory-data-gov/](https://apis.io/providers/inventory-data-gov/).
 
